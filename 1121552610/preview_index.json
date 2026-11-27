@@ -1,7 +1,7 @@
 {
   "qq_number": "3764049564",
   "group_number": "1121552610",
-  "updated_at": "2026-11-27T07:24:11+00:00",
+  "updated_at": "2026-11-27T07:36:11+00:00",
   "skins": [
     {
       "name": "萱の期13",
@@ -23,6 +23,13 @@
       "thumb": "萱期13.bds_py_26_light_thumb.png",
       "full": "萱期13.bds_py_26_light_thumb.png",
       "file_id": "52079304"
+    },
+    {
+      "name": "萱の期13",
+      "file": "萱期13融底.bdi",
+      "thumb": "萱期13融底.bdi_py_26_light_thumb.png",
+      "full": "萱期13融底.bdi_py_26_light_thumb.png",
+      "file_id": "51885260"
     }
   ]
 }
